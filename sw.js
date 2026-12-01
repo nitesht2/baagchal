@@ -1,4 +1,4 @@
-const CACHE_NAME = 'baghchal-v6';
+const CACHE_NAME = 'baghchal-v7';
 const ASSETS_TO_CACHE = [
     '/baagchal/',
     '/baagchal/index.html',
